@@ -1,5 +1,8 @@
 import os
 import pandas as pd
+import pandas.core.dtypes.common as _pd_common
+if not hasattr(_pd_common, "infer_dtype_from_object"):
+    _pd_common.infer_dtype_from_object = lambda x: type(x)
 from evidently import Report, Dataset
 from evidently.presets import DataDriftPreset
 from src.models.ml_models import FEATURE_COLS
