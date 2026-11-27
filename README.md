@@ -2,6 +2,9 @@
 
 **End-to-End Multi-Modal Market Regime, Risk & Anomaly Intelligence System**
 
+**Live Dashboard:** https://quantpulse-ai-uvdndj3z6vkb2znzhgzkxx.streamlit.app
+**Live API Docs:** https://quantpulse-ai-1.onrender.com/docs *(Note: Free tier wakes in ~45s)*
+
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.5+-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-2.0+-189FDD?style=flat)](https://xgboost.readthedocs.io/)
